@@ -227,16 +227,6 @@ npm run build
 - Cyber Monday: `CYBER50` (50% OFF)
 - Student Discount: `YOUTH15` (15% OFF)
 
-## 📖 Documentation
-
-- **README.md** - This file
-- **database-setup.md** - Complete database integration guide
-- **QUICK_START_DATABASE.md** - 5-minute Firebase setup
-- **LOGIN_UPDATE.md** - Login system documentation
-- **FINAL_UPDATE_SUMMARY.md** - Latest updates summary
-- **.env.example** - Environment variables template
-
----
 
 Built with ❤️ using React, Vite, and Tailwind CSS
 
